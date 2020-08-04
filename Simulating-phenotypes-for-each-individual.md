@@ -1,4 +1,4 @@
 
 After simulating genotypes under each model, we simulated heritable and non-heritable phenotypes for each individual. We simulated non-heritable phenotypes was to evaluate the effect of the stratification on inflation in the test statistic and heritable phenotype to evaluate the effect on distribution of polygenic scores.
 
-The scripts used to carry out these analyses are under /gwas/*/scripts/simphenotype as the phenotype simulation was carried out along with the GWAS in one pipeline. For the reader's ease, I have included .Rmd files under /simulating_phenotypes to demonstrate how the phenotypes were simulated.
+The scripts used to carry out these analyses are under /gwas/*/scripts/simphenotype as the phenotype simulation was carried out along with the GWAS in one pipeline. For the reader's ease, I have included .Rmd and .html files under /simulating_phenotypes to demonstrate how the phenotypes were simulated.
