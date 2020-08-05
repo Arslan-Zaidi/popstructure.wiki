@@ -1,12 +1,16 @@
 
+## Introduction
+
 Once the migration parameter was optimized for each demographic model, we simulated genotypes for a larger genome (200Mb) for all downstream analyses (e.g. GWAS and polygenic risk calculations) using _msprime_ and carried out principal components using common and rare variants.
+
+## Implementation
 
 The scripts for these analyses can be found in /simulating_genotypes/grid and /simulating_genotypes/ukb directories. An example pipeline is shown below for the `recent' structure demographic model.
 
-1. Simulate genotypes for a larger genome (200Mb) under each demographic model.
+### 1. Simulate genotypes for a larger genome (200Mb) under each demographic model.
 
 Script used:
-`bash popstructure/simulating_genotypes/grid/t100/generate_genos_gridt100_wrapper.sh`
+`bash popstructure/simulating_genotypes/grid/tau100/generate_genos_gridt100_wrapper.sh`
 
 details of script
 
@@ -16,7 +20,7 @@ details of script
 chr=${1}
 
 #run msprime and output vcf file
-python generate_genos_grid.py \
+python popstructure/simulating_genotypes/grid/generate_genos_grid.py \
  --sample_size 750 \
  --chr ${chr} \
  --outpre genotypes/genos_gridt100_l1e7_ss750_m0.05 \
@@ -35,9 +39,9 @@ bcftools index genotypes/genos_gridt100_l1e7_ss750_m0.05_chr${chr}.ids.vcf.gz
 
 ```
 
-Step 2. Convert to PLINK format and split into training, testing, and sibling sets.
+### Step 2. Convert to PLINK format and split into training, testing, and sibling sets.
 
-script used: /popstructure/simulating_genotypes/grid/tau100/vcf2plink_t100.sh
+script used: `/popstructure/simulating_genotypes/grid/tau100/vcf2plink_t100.sh`
 
 ```
 #!/bin/bash
@@ -80,7 +84,9 @@ plink2 \
 
 ```
 
-3. Carry out PCA on genotypes for common and rare variants in the training set.
+### Step 3. Carry out PCA on genotypes for common and rare variants in the training set.
+
+script used: `popstructure/simulating_genotypes/grid/tau100/pca_t100.sh`
 
 ```
 #!/bin/bash
