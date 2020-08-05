@@ -7,4 +7,7 @@ Once the migration parameter was optimized for each demographic model, we simula
 
 3. Carry out PCA on genotypes for common and rare variants in the training set.
 
-The scripts for these analyses can be found in /simulating_genotypes/grid and /simulating_genotypes/ukb directories.
+The scripts for these analyses can be found in /simulating_genotypes/grid and /simulating_genotypes/ukb directories. An example pipeline is shown below for the `recent' structure demographic model. 
+
+`bash popstructure/simulating_genotypes/grid/t100/generate_genos_gridt100_wrapper.sh`
+
