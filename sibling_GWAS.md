@@ -1,6 +1,6 @@
 ## Introduction
 
-For sibling GWAS, I used the the genotypes simulated by _msprime_ under the recent srtucture model, carried out `matings', and generated haplotypes of a pair of children for each mate pair.
+For sibling GWAS, I used the the genotypes simulated by _msprime_ under the recent srtucture model, carried out 'matings', and generated haplotypes of a pair of children for each mate pair.
 
 ## Implementation
 

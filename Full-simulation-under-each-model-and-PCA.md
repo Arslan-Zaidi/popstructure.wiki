@@ -5,12 +5,12 @@ Once the migration parameter was optimized for each demographic model, we simula
 
 ## Implementation
 
-The scripts for these analyses can be found in /simulating_genotypes/grid and /simulating_genotypes/ukb directories. An example pipeline is shown below for the `recent' structure demographic model.
+The scripts for these analyses can be found in /simulating_genotypes/grid and /simulating_genotypes/ukb directories. An example pipeline is shown below for the 'recent' structure demographic model.
 
 ### 1. Simulate genotypes for a larger genome (200Mb) under each demographic model.
 
 Script used:
-`bash popstructure/simulating_genotypes/grid/tau100/generate_genos_gridt100_wrapper.sh`
+'bash popstructure/simulating_genotypes/grid/tau100/generate_genos_gridt100_wrapper.sh'
 
 details of script
 
